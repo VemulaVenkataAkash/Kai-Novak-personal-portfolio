@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kai Novak | Cinematic Video Editor</title>
+    <meta name="description" content="Professional video editor portfolio specializing in cinematic grading and cutting.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">KAI<span>NOVAK</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact" class="btn-primary">Hire Me</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-up">Crafting Visual <br><span class="highlight">Masterpieces</span></h1>
+            <p class="fade-up delay-1">Professional Video Editor, Colorist, & Visual Storyteller. Elevating your footage to cinematic standards.</p>
+            <div class="hero-buttons fade-up delay-2">
+                <a href="#portfolio" class="btn-primary">View Showreel</a>
+                <a href="#contact" class="btn-secondary">Let's Talk</a>
+            </div>
+            <div class="skills-tags fade-up delay-3">
+                <span class="tag">Premiere Pro</span>
+                <span class="tag">DaVinci Resolve</span>
+                <span class="tag">After Effects</span>
+            </div>
+        </div>
+        <div class="hero-image fade-in">
+            <!-- Glassmorphism frame over an unsplash image -->
+            <div class="glass-panel main-panel">
+                <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Video Editing Setup" class="setup-img">
+                <div class="play-btn">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="white"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title fade-up">My <span class="highlight">Expertise</span></h2>
+            <div class="services-grid">
+                <div class="service-card glass fade-up">
+                    <div class="icon">🎬</div>
+                    <h3>Cinematic Editing</h3>
+                    <p>Seamless cuts, perfect pacing, and compelling storytelling tailored for commercials and films.</p>
+                </div>
+                <div class="service-card glass fade-up delay-1">
+                    <div class="icon">🎨</div>
+                    <h3>Color Grading</h3>
+                    <p>Advanced color correction and cinematic looks using DaVinci Resolve to bring emotions to life.</p>
+                </div>
+                <div class="service-card glass fade-up delay-2">
+                    <div class="icon">✨</div>
+                    <h3>Motion Graphics</h3>
+                    <p>Engaging titles, lower thirds, and smooth transitions that add professional polish to your videos.</p>
+                </div>
+                <div class="service-card glass fade-up delay-3">
+                    <div class="icon">🔊</div>
+                    <h3>Sound Design</h3>
+                    <p>Immersive audio mixing and sound effects that punch up the impact of the visuals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title fade-up">Featured <span class="highlight">Work</span></h2>
+            <div class="portfolio-filters fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="commercial">Commercials</button>
+                <button class="filter-btn" data-filter="music">Music Videos</button>
+                <button class="filter-btn" data-filter="documentary">Documentary</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item commercial fade-up">
+                    <img src="https://images.unsplash.com/photo-1601506521793-dc748fc80b67?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Car Commercial">
+                    <div class="portfolio-overlay">
+                        <div class="overlay-content">
+                            <h3>Velocity Drive</h3>
+                            <p>Commercial Editing & Grading</p>
+                            <button class="view-btn">Play Video</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item music fade-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Music Video">
+                    <div class="portfolio-overlay">
+                        <div class="overlay-content">
+                            <h3>Neon Nights</h3>
+                            <p>Music Video Edit</p>
+                            <button class="view-btn">Play Video</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item documentary fade-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1590102660124-749e7561f3a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Nature Documentary">
+                    <div class="portfolio-overlay">
+                        <div class="overlay-content">
+                            <h3>Alpine Echoes</h3>
+                            <p>Documentary Editing</p>
+                            <button class="view-btn">Play Video</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats glass-section">
+        <div class="container stats-container">
+            <div class="stat-item fade-up">
+                <h3 class="counter" data-target="150">0</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item fade-up delay-1">
+                <h3 class="counter" data-target="5">0</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item fade-up delay-2">
+                <h3 class="counter" data-target="42">0</h3>
+                <p>Happy Clients</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper glass fade-up">
+                <div class="contact-info">
+                    <h2>Let's create something <span class="highlight">amazing</span> together.</h2>
+                    <p>Available for freelance opportunities and exciting projects.</p>
+                    <div class="contact-details">
+                        <p>📧 hello@kainovak.com</p>
+                        <p>📍 Los Angeles, CA</p>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="input-group">
+                        <select id="project-type" required>
+                            <option value="" disabled selected>Select Project Type</option>
+                            <option value="commercial">Commercial</option>
+                            <option value="music">Music Video</option>
+                            <option value="film">Short Film / Documentary</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">KAI<span>NOVAK</span></div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Vimeo</a>
+                <a href="#">LinkedIn</a>
+            </div>
+            <p>&copy; 2026 Kai Novak. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="modal">
+        <div class="modal-content glass">
+            <span class="close-modal">&times;</span>
+            <div class="video-container">
+                <div class="mock-video">
+                    <p>Playing Video...</p>
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                </div>
+            </div>
+            <h3 id="modal-title">Project Title</h3>
+            <p id="modal-desc">Project Description</p>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast glass">Message sent successfully!</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
